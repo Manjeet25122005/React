@@ -1,0 +1,16 @@
+.head{
+    margin-top: 10px;
+    border-radius: 20px;
+    height: 40px;
+    width: 80%;
+    border: solid black 1px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.co{
+    margin-left: 25%;
+    margin-right: 25%;
+}
